@@ -1,0 +1,23 @@
+{
+  "name": "clipboard-sync",
+  "version": "1.0.0",
+  "description": "Simple TCP-based clipboard synchronization between devices on the same network.",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  },
+  "keywords": [
+    "clipboard",
+    "tcp",
+    "sync",
+    "winston"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "winston": "^3.18.3"
+  }
+}
